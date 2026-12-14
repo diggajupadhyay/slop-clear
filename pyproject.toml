@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "slop-clear"
+version = "1.0.0"
+description = "Strip metadata from images to avoid AI content filtering on social platforms"
+requires-python = ">=3.8"
+license = { text = open("LICENSE").read() }
+keywords = ["metadata", "png", "jpg", "webp", "ai", "content", "filter"]
+homepage = "https://github.com/diggajupadhyay/slop-clear"
+authors = [
+  { name="diggajupadhyay", email="diggajupadhyay@example.com" },
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: End Users/Desktop",
+  "Topic :: Multimedia :: Graphics",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+]
+
+dependencies = [
+  "pillow>=9.0.0",
+]
+
+[project.scripts]
+slop-clear = "slop_clear.tool:main"
